@@ -1,1 +1,1 @@
-Welcome to the Esmegch97 wiki!
+Welcome to the wiki!
